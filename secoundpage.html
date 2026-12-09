@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>thetable</title>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" type="text/css" href="style2.css">
+</head>
+
+<body class="bodd">
+<nav class="navbar">
+    <h2>GPA </h2>
+
+
+    <div class="nav-links" id="navLinks">
+        <a href="gpa.html">Back</a>
+       
+    </div>
+</nav>
+   <table class="table-content" >
+    
+<thead class="thead">
+    <tr>
+         <th>#</th>
+        <th>courses</th>
+        <th>Cr.Hr</th>
+        <th>grades</th>
+    </tr>
+</thead>
+ <tbody id="rows">
+ <tr>
+    <td>1</td>
+    <td>   <input type="text" class="name" placeholder="Course name" ></td>
+    <td>   <input type="number" class="crhr" min="0" placeholder="Cr.Hr"  step="any"></td>
+    <td>   <select class="grade">
+        <option value="" disabled selected>GRADES</option>
+        <option value="4.0">A+/A</option>
+        <option value="3.75">A-</option>
+        <option value="3.5">B+</option>
+        <option value="3.0">B</option>
+        <option value="2.75">B-</option>
+        <option value="2.5">C+</option>
+        <option value="2.0">C</option>
+        <option value="1.75">C-</option>
+        <option value="1.5">D+</option>
+        <option value="1.0">D</option>
+        <option value="0.75">D-</option>
+        <option value="0">F</option>
+    </select></td>
+    
+ </tr>
+</tbody>
+</table> 
+<div class="btns">
+  <button type="button" class="bcss  bcss1" id="add">Add course</button>
+  <button type="button" class="bcss bcss2" id="calc">Calculate GPA</button></div>
+  <p id="msg"></p>
+  
+<div class="summary-cards">
+  <div class="summary-card">
+    <span class="summary-label">Total Cr.Hr</span>
+    <span class="summary-value" id="totalCrSpan">0</span>
+  </div>
+  <div class="summary-card">
+    <span class="summary-label">GPA</span>
+    <span class="summary-value" id="gpa">-</span>
+  </div>
+</div>
+<script src="gpa.js"></script>
+</body>
+</html>
+
